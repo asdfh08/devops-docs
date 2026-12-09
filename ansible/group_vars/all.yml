@@ -1,0 +1,7 @@
+---
+app_image: "ghcr.io/asdfh08/devops-ci-app"
+app_tag: "22d333a041a7d29c05cc8cef2c6f5f618b37ebc5"
+app_platform: "linux/amd64"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
